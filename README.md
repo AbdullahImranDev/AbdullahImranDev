@@ -1,16 +1,19 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.gif">
+  <img width="100%" src="./light.gif" alt="Abdullah Imran | Data Science student in Pakistan • Python and C# | Venuora, an object-oriented event hall booking project">
+</picture>
 
-<!--
-**AbdullahImranDev/AbdullahImranDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.png">
+  <img width="100%" src="./light.png" alt="Python, C#, OOP and GitHub • GitHub activity">
+</picture>
 
-Here are some ideas to get you started:
+### 🟥 projects  ·  `featured`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### [Venuora ↗](https://github.com/AbdullahImranDev/Smart-Event-Hall-Booking)
+
+I worked on a hall booking and management system for my object-oriented programming course.
+
+`C#` · `SQL Server` · `CSC-103`
+
+[Browse all repositories →](https://github.com/AbdullahImranDev?tab=repositories)

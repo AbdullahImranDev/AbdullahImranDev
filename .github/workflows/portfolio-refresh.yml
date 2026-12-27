@@ -1,0 +1,31 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    paths: ['scripts/portfolio_stats.py', '.github/workflows/portfolio-refresh.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core python3-pil
+      - run: /usr/bin/python3 scripts/portfolio_stats.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark.png light.png
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh profile graphics"
+          gh auth setup-git
+          git push
